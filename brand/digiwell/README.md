@@ -4,7 +4,8 @@ The source of truth for any Digiwell video, slide, graphic or overlay made in th
 Hand this folder to a new session and it has everything: tokens, fonts, helpers, textures,
 footage, copy rules and a worked reference project.
 
-> **Reference build:** `video-projects/digiwell-sizzle/` (the 42s "How we work" sizzle, 16:9 + 9:16).
+> **Reference builds:** `video-projects/digiwell-sizzle/` (42s "How we work" sizzle), `video-projects/digiwell-fast-cut/`
+> (17s fast cut on a 120 BPM grid) and `video-projects/digiwell-deck/` (10-slide presenter deck). All 16:9; the videos also 9:16.
 > When in doubt, copy what it does.
 
 ---
@@ -113,7 +114,10 @@ Calm and editorial. Confident, not hype.
   bottom-up cover with mint edge, centre iris, horizontal split, diagonal wipe with a mint slab,
   slow dissolve for proof. Incoming scene overlaps the outgoing by 0.4s.
 - **Underlines and strikes** reveal left to right (clip wipe, not dash animation).
-- **Pace:** 3.5–6s per beat; the outro holds 4s+.
+- **Pace:** 3.5–6s per beat for explainers; 0.25–0.75s per cut for fast cuts (120 BPM grid). The outro holds 4s+.
+- **GSAP gotcha:** `tl.fromTo()` applies its *from* values the moment the timeline is built. For overlays that
+  must stay invisible until their cue (flash frames, streaks, anything over the whole frame), pass
+  `immediateRender: false`, or the overlay sits on every frame before it.
 - Grain on every scene (`.cn-grain`). No chrome gradients, no perspective grids (those are
   `MOTION_PHILOSOPHY.md` defaults; this brand overrides them, but keep its discipline).
 
