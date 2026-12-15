@@ -1,0 +1,57 @@
+<template id="s06-services-template">
+  <script src="assets/gsap.min.js"></script>
+  <script src="assets/deck.js"></script>
+
+  <div data-composition-id="s06-services" data-start="0" data-duration="3.0" data-width="1920" data-height="1080">
+    <div class="dw-slide">
+      <div class="dw-panel">
+        <div class="dw-chrome"><div class="dw-brand"></div><div>What we do</div><div>06&nbsp;/&nbsp;10</div></div>
+          <div class="dw-rule"></div>
+        <div class="dw-content">
+          <div class="dw-eyebrow">What we do</div>
+          <div class="dw-h-l p-head" data-words>One owner for <span class="dw-acc">the whole journey.</span></div>
+          <div class="p-row">
+            <div class="dw-card p-card p01"><div class="dw-eyebrow">01</div><div class="dw-h-s p-t">Strategy</div><div class="dw-body">What to send, to whom, and when.</div></div>
+            <div class="dw-card p-card p02"><div class="dw-eyebrow">02</div><div class="dw-h-s p-t">Copy</div><div class="dw-body">Welcome emails, nurture and newsletters, written for your readers.</div></div>
+            <div class="dw-card p-card p03"><div class="dw-eyebrow">03</div><div class="dw-h-s p-t">Implementation</div><div class="dw-body">Built, tested and handed over in the tools you already use.</div></div>
+          </div>
+          <div class="dw-body p-cap">One journey at a time: welcome and nurture, a newsletter, or enquiry follow&#8209;up.</div>
+        </div>
+        <div class="dw-vignette"></div>
+        <div class="dw-grain"></div>
+      </div>
+      <div class="dw-edge"></div>
+    </div>
+
+    <style>
+      [data-composition-id="s06-services"] .p-head { margin-top: 18px; }
+      [data-composition-id="s06-services"] .p-row { margin-top: 64px; display: flex; gap: 36px; }
+      [data-composition-id="s06-services"] .p-card { flex: 1 1 0; height: 360px; padding: 44px 42px; display: flex; flex-direction: column; gap: 20px; }
+      [data-composition-id="s06-services"] .p-t { margin-top: 4px; }
+      [data-composition-id="s06-services"] .p-cap { margin-top: 40px; color: var(--dw-text-3); }
+    </style>
+
+    <script>
+      (function () {
+        var SLOT = 3.0;
+        var root = document.querySelector('[data-composition-id="s06-services"]');
+        var q = function (s) { return root.querySelector(s); };
+        var qa = function (s) { return root.querySelectorAll(s); };
+        DW.marks(root);
+        DW.words(root);
+        var tl = gsap.timeline({ paused: true });
+        var t0 = DW.enter(tl, root);
+        // Fragments (deck.json): rest at 1.2 / 1.8 / 2.4, one card lands per click.
+        DW.rise(tl, q('.dw-eyebrow'), t0, { y: 0, x: -30 });
+        DW.rise(tl, qa('.p-head .dw-w'), t0 + 0.08, { y: 60 });
+        DW.rise(tl, q('.p-cap'), t0 + 0.4, { y: 16, ease: 'power2.out' });
+        [['.p01', 0.62], ['.p02', 1.25], ['.p03', 1.85]].forEach(function (k) {
+          tl.from(q(k[0]), { y: 60, opacity: 0, duration: 0.5, ease: 'power3.out' }, k[1]);
+        });
+        DW.hold(tl, SLOT);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["s06-services"] = tl;
+      })();
+    </script>
+  </div>
+</template>

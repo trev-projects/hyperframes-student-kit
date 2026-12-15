@@ -5,18 +5,18 @@
   <div data-composition-id="s08-compare" data-start="0" data-duration="2.6" data-width="1920" data-height="1080">
     <div class="dw-slide">
       <div class="dw-panel">
-        <div class="dw-chrome"><div class="dw-brand">Digiwell<span class="dw-dot">.</span></div><div>WHAT YOU CAN COUNT ON</div><div>08&nbsp;/&nbsp;09</div></div>
+        <div class="dw-chrome"><div class="dw-brand"></div><div>What you can count on</div><div>08&nbsp;/&nbsp;10</div></div>
           <div class="dw-rule"></div>
         <div class="dw-content">
           <div class="dw-eyebrow">What you can count on</div>
-          <div class="dw-h-m cp-head" data-words>One owner. One agreed journey.</div>
+          <div class="dw-h-m cp-head" data-words>One owner. Your tools. <span class="dw-acc">Your data.</span></div>
           <div class="cp-row">
-            <div class="cp-col cp-before"><div class="dw-mono cp-label">WITHOUT A CLEAR OWNER</div><ul class="dw-body">
-<li class="cp-b">People subscribe and hear nothing useful</li>
-<li class="cp-b">Enquiries wait on whoever has time</li>
+            <div class="cp-col cp-before"><div class="dw-mono cp-label">Without a clear owner</div><ul class="dw-body">
+<li class="cp-b">People join and hear nothing useful</li>
 <li class="cp-b">The newsletter goes out when someone remembers</li>
+<li class="cp-b">Enquiries wait on whoever has time</li>
             </ul></div>
-            <div class="cp-col cp-after dw-card dw-feature"><div class="dw-mono cp-label">WITH DIGIWELL</div><ul class="dw-body">
+            <div class="cp-col cp-after dw-card dw-feature"><div class="dw-mono cp-label">With Digiwell</div><ul class="dw-body">
 <li class="cp-a">One accountable owner, from strategy to testing</li>
 <li class="cp-a">Scope agreed in writing</li>
 <li class="cp-a">Built in your existing tools, with your data under your control</li>
@@ -33,16 +33,17 @@
 
     <style>
       [data-composition-id="s08-compare"] .cp-head { margin-top: 18px; }
-      [data-composition-id="s08-compare"] .cp-row { margin-top: 60px; display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: start; }
-      [data-composition-id="s08-compare"] .cp-col { padding: 46px 54px; border-radius: 26px; }
-      [data-composition-id="s08-compare"] .cp-before { border: 1px dashed var(--dw-card-border); }
-      [data-composition-id="s08-compare"] .cp-label { font-size: 22px; letter-spacing: 3px; color: var(--dw-muted); margin-bottom: 24px; }
-      [data-composition-id="s08-compare"] .cp-after .cp-label { color: var(--dw-sand); }
-      [data-composition-id="s08-compare"] ul { list-style: none; display: flex; flex-direction: column; gap: 18px; }
-      [data-composition-id="s08-compare"] li { position: relative; padding-left: 50px; }
-      [data-composition-id="s08-compare"] .cp-b { color: var(--dw-muted); text-decoration: line-through; text-decoration-color: rgba(181,83,46,0.6); text-decoration-thickness: 3px; }
-      [data-composition-id="s08-compare"] .cp-b::before { content: "\2715"; position: absolute; left: 0; color: var(--dw-muted); }
-      [data-composition-id="s08-compare"] .cp-a::before { content: "\2713"; position: absolute; left: 0; color: var(--dw-sand); font-weight: 700; }
+      [data-composition-id="s08-compare"] .cp-row { margin-top: 56px; display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: start; }
+      [data-composition-id="s08-compare"] .cp-col { padding: 44px 52px; border-radius: 20px; }
+      [data-composition-id="s08-compare"] .cp-before { border: 1px dashed var(--dw-line-2); }
+      [data-composition-id="s08-compare"] .cp-label { font-size: 18px; color: var(--dw-text-3); margin-bottom: 24px; }
+      [data-composition-id="s08-compare"] .cp-after .cp-label { color: var(--dw-mint-2); }
+      [data-composition-id="s08-compare"] ul { list-style: none; display: flex; flex-direction: column; gap: 16px; }
+      [data-composition-id="s08-compare"] li { position: relative; padding-left: 48px; }
+      [data-composition-id="s08-compare"] .cp-b { color: var(--dw-text-3); text-decoration: line-through; text-decoration-color: rgba(127,182,158,0.55); text-decoration-thickness: 2px; }
+      [data-composition-id="s08-compare"] .cp-b::before { content: "\2715"; position: absolute; left: 0; color: var(--dw-text-3); }
+      [data-composition-id="s08-compare"] .cp-a { color: var(--dw-text); }
+      [data-composition-id="s08-compare"] .cp-a::before { content: "\2713"; position: absolute; left: 0; color: var(--dw-mint); font-weight: 700; }
     </style>
 
     <script>
@@ -51,15 +52,16 @@
         var root = document.querySelector('[data-composition-id="s08-compare"]');
         var q = function (s) { return root.querySelector(s); };
         var qa = function (s) { return root.querySelectorAll(s); };
+        DW.marks(root);
         DW.words(root);
         var tl = gsap.timeline({ paused: true });
         var t0 = DW.enter(tl, root);
         DW.rise(tl, q('.dw-eyebrow'), t0, { y: 0, x: -30 });
-        DW.rise(tl, qa('.cp-head .dw-w'), t0 + 0.08, { y: 70 });
-        DW.rise(tl, q('.cp-before'), t0 + 0.4, { y: 0, x: -60, ease: 'power3.out' });
-        DW.rise(tl, qa('.cp-b'), t0 + 0.5, { y: 0, x: -24, stagger: 0.08, ease: 'power2.out' });
-        DW.rise(tl, q('.cp-after'), t0 + 0.62, { y: 60, rotation: 1.5, ease: 'back.out(1.4)' });
-        DW.rise(tl, qa('.cp-a'), t0 + 0.8, { y: 0, x: 24, stagger: 0.08, ease: 'power2.out' });
+        DW.rise(tl, qa('.cp-head .dw-w'), t0 + 0.08, { y: 60 });
+        DW.rise(tl, q('.cp-before'), t0 + 0.4, { y: 0, x: -50, ease: 'power3.out' });
+        DW.rise(tl, qa('.cp-b'), t0 + 0.5, { y: 0, x: -20, stagger: 0.08, ease: 'power2.out' });
+        DW.rise(tl, q('.cp-after'), t0 + 0.62, { y: 50, ease: 'power3.out' });
+        DW.rise(tl, qa('.cp-a'), t0 + 0.8, { y: 0, x: 20, stagger: 0.08, ease: 'power2.out' });
         DW.hold(tl, SLOT);
         window.__timelines = window.__timelines || {};
         window.__timelines["s08-compare"] = tl;

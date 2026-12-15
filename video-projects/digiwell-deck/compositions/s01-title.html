@@ -6,14 +6,14 @@
     <div class="dw-slide">
       <div class="dw-panel">
         <div class="dw-content t-grid">
-          <div class="t-mark"><div class="t-word">Digiwell<span class="dw-dot">.</span></div><div class="t-sub dw-mono">MARKETING</div></div>
+          <div class="t-mark"><div class="dw-mark t-word"></div><div class="t-sub dw-mono">Marketing</div></div>
           <div class="t-main">
-            <div class="dw-eyebrow t-eye">Email strategy and implementation</div>
-            <div class="dw-h-xl t-h1" data-words>Give interested people</div>
-            <div class="dw-h-xl t-h2"><span class="t-the" data-words>a</span> <span class="dw-hl"><span class="dw-hl-bar"></span><span class="dw-hl-text">clear next step.</span></span></div>
-            <div class="dw-lede t-lede">For established, expert-led businesses. We turn the interest you already have into consistent email follow-up.</div>
+            <div class="dw-eyebrow t-eye">Email strategy, copy and implementation</div>
+            <div class="dw-h-xl t-h1" data-words>Turn the audience you&rsquo;ve already earned</div>
+            <div class="dw-h-xl t-h2"><span class="dw-hl"><span class="dw-hl-bar"></span><span class="dw-hl-text">into more business.</span></span></div>
+            <div class="dw-lede t-lede">For coaches, consultants, authors and course creators.</div>
           </div>
-          <div class="t-foot dw-mono"><span>TREVOR DAVIS &middot; TORONTO, ON</span><span class="dw-accent">DIGIWELLMARKETING.COM</span></div>
+          <div class="t-foot dw-mono"><span>Trevor Davis &middot; Toronto, ON</span><span class="dw-accent">digiwellmarketing.com</span></div>
         </div>
         <div class="dw-vignette"></div>
         <div class="dw-grain"></div>
@@ -23,12 +23,12 @@
 
     <style>
       [data-composition-id="s01-title"] .t-grid { padding: 90px 120px 90px; justify-content: space-between; }
-      [data-composition-id="s01-title"] .t-word { font-weight: 800; font-size: 64px; letter-spacing: -2px; line-height: 1; }
-      [data-composition-id="s01-title"] .t-sub { margin-top: 8px; font-size: 18px; letter-spacing: 7px; color: var(--dw-muted); }
-      [data-composition-id="s01-title"] .t-eye { margin-bottom: 26px; }
-      [data-composition-id="s01-title"] .t-h1, [data-composition-id="s01-title"] .t-h2 { font-size: 116px; letter-spacing: -3.6px; }
-      [data-composition-id="s01-title"] .t-lede { margin-top: 34px; max-width: 1180px; }
-      [data-composition-id="s01-title"] .t-foot { display: flex; justify-content: space-between; font-size: 22px; color: var(--dw-muted); padding-top: 26px; border-top: 1px solid var(--dw-rule); }
+      [data-composition-id="s01-title"] .t-word { font-size: 64px; }
+      [data-composition-id="s01-title"] .t-sub { margin-top: 22px; font-size: 16px; letter-spacing: 0.4em; color: var(--dw-text-3); }
+      [data-composition-id="s01-title"] .t-eye { margin-bottom: 30px; }
+      [data-composition-id="s01-title"] .t-h1, [data-composition-id="s01-title"] .t-h2 { font-size: 112px; max-width: 1560px; }
+      [data-composition-id="s01-title"] .t-lede { margin-top: 40px; max-width: 1180px; }
+      [data-composition-id="s01-title"] .t-foot { display: flex; justify-content: space-between; font-size: 20px; color: var(--dw-text-3); padding-top: 26px; border-top: 1px solid var(--dw-rule); }
     </style>
 
     <script>
@@ -37,15 +37,17 @@
         var root = document.querySelector('[data-composition-id="s01-title"]');
         var q = function (s) { return root.querySelector(s); };
         var qa = function (s) { return root.querySelectorAll(s); };
+        DW.marks(root);
         DW.words(root);
         var tl = gsap.timeline({ paused: true });
         var t0 = DW.enter(tl, root);
         DW.rise(tl, q('.t-mark'), t0, { y: -30 });
+        DW.drawMark(tl, q('.t-word'), t0 + 0.2, 0.6);
         DW.rise(tl, q('.t-eye'), t0 + 0.12, { y: 0, x: -30 });
-        DW.rise(tl, qa('.t-h1 .dw-w'), t0 + 0.18, { y: 90, stagger: 0.06 });
-        DW.rise(tl, [q('.t-the .dw-w'), q('.t-h2 .dw-hl-text')], t0 + 0.38, { y: 90, stagger: 0.06 });
-        DW.swash(tl, q('.dw-hl-bar'), t0 + 0.72);
-        DW.rise(tl, q('.t-lede'), t0 + 0.62, { y: 24, ease: 'power2.out' });
+        DW.rise(tl, qa('.t-h1 .dw-w'), t0 + 0.18, { y: 60, stagger: 0.05 });
+        DW.rise(tl, q('.t-h2 .dw-hl-text'), t0 + 0.45, { y: 60 });
+        DW.swash(tl, q('.dw-hl-bar'), t0 + 0.8);
+        DW.rise(tl, q('.t-lede'), t0 + 0.65, { y: 24, ease: 'power2.out' });
         DW.rise(tl, q('.t-foot'), t0 + 0.8, { y: 20, ease: 'power2.out' });
         DW.hold(tl, SLOT);
         window.__timelines = window.__timelines || {};

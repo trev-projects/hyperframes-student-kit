@@ -1,50 +1,79 @@
 {
-  "title": "Digiwell Marketing · Email strategy and implementation",
+  "title": "Digiwell Marketing · Email strategy, copy and implementation",
   "motionBridge": true,
   "slides": [
     {
       "id": "s01-title",
-      "rests": [1.7],
-      "notes": "Category first: email strategy and implementation for expert-led businesses. The promise is a clear next step for people who already showed interest. AI is how the work gets done, not the pitch."
+      "rests": [
+        1.7
+      ],
+      "notes": "Category first: email strategy, copy and implementation for coaches, consultants, authors and course creators. The promise: turn the audience they already earned into more business. AI is how the work gets done, not the pitch."
     },
     {
       "id": "s02-agenda",
-      "rests": [1.6],
-      "notes": "Four parts: the problem, why one journey, how we work, where to start. It ends in a conversation, not a pitch."
+      "rests": [
+        1.6
+      ],
+      "notes": "Four parts: the problem, what we do, how we work, where to start. It ends in a conversation, not a pitch."
     },
     {
       "id": "s03-divider",
-      "rests": [1.3],
-      "notes": "Section 01. The problem lives after someone shows interest, not before."
+      "rests": [
+        1.3
+      ],
+      "notes": "Section 01. The problem lives after someone joins the list, not before."
     },
     {
       "id": "s04-statement",
-      "rests": [1.95],
-      "notes": "The thesis. Let line two land. Describe the gap from their side: people subscribe, enquire, then hear nothing useful."
+      "rests": [
+        1.95
+      ],
+      "notes": "The thesis. Let the strike land, then the second line. Describe the gap from their side: people join, then hear nothing useful."
     },
     {
       "id": "s05-questions",
-      "rests": [1.5, 2.1, 2.7],
-      "notes": "One question per click. Ask, then pause. These are questions, not a diagnosis of them. No stats here until proof is approved."
+      "rests": [
+        1.5,
+        2.1,
+        2.7
+      ],
+      "notes": "One question per click. Ask, then pause. Questions, not a diagnosis. No stats until proof is approved."
     },
     {
-      "id": "s06-journeys",
-      "rests": [1.2, 1.8, 2.4],
-      "notes": "One card per click. This is a choice, not a bundle: every build is one journey. Ask which one matters most to them."
+      "id": "s06-services",
+      "rests": [
+        1.2,
+        1.8,
+        2.4
+      ],
+      "notes": "One card per click: strategy, copy, implementation, one owner for all three. Then the caption: we build one journey at a time. Ask which one matters most."
     },
     {
       "id": "s07-process",
-      "rests": [2.3],
+      "rests": [
+        2.3
+      ],
       "notes": "Fit conversation, scoped build, test and their sign-off, handover. Ongoing help is scoped separately, never assumed."
     },
     {
       "id": "s08-compare",
-      "rests": [2.0],
+      "rests": [
+        2.0
+      ],
       "notes": "Left column is the lived pain. Right column is what they can count on. No outcome promises: no leads, revenue or inbox placement."
     },
     {
-      "id": "s09-cta",
-      "rests": [1.85],
+      "id": "s09-founder",
+      "rests": [
+        1.8
+      ],
+      "notes": "Who they'd work with. Toronto Tech Week 2026 workshop with StartGBC at George Brown Polytechnic. The person they talk to does the work."
+    },
+    {
+      "id": "s10-cta",
+      "rests": [
+        1.85
+      ],
       "notes": "One ask: let's talk about your email. We'll see where things stand and whether there's a useful first project. Leave this up."
     }
   ]

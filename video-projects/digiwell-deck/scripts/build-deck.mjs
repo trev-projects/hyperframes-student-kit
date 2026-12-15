@@ -81,13 +81,15 @@ const html = `<!doctype html>
     <!-- Fonts are self-hosted in assets/fonts (declared in deck.css). Preloading
          them means the first slide never plays while text is still invisible,
          and the deck presents fully offline. -->
-    <link rel="preload" href="assets/fonts/Sora.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/Newsreader.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/Newsreader-Italic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/Fraunces.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/Inter.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="assets/fonts/Manrope.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="assets/fonts/JetBrainsMono.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="assets/deck.css" />
     <style>
       * { margin: 0; padding: 0; box-sizing: border-box; }
-      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #F1ECE3; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #0E1714; }
       .slide-layer { position: absolute; top: 0; left: 0; width: 1920px; height: 1080px; }
     </style>
   </head>

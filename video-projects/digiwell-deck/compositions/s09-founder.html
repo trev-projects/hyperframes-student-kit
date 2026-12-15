@@ -1,0 +1,60 @@
+<template id="s09-founder-template">
+  <script src="assets/gsap.min.js"></script>
+  <script src="assets/deck.js"></script>
+
+  <div data-composition-id="s09-founder" data-start="0" data-duration="2.4" data-width="1920" data-height="1080">
+    <div class="dw-slide">
+      <div class="dw-panel">
+        <div class="dw-chrome"><div class="dw-brand"></div><div>Who you&rsquo;d work with</div><div>09&nbsp;/&nbsp;10</div></div>
+          <div class="dw-rule"></div>
+        <div class="dw-content f-grid">
+          <div class="f-txt">
+            <div class="dw-eyebrow">Toronto Tech Week 2026</div>
+            <div class="dw-h-l f-name">Trevor Davis</div>
+            <div class="f-role">Founder, Digiwell Marketing</div>
+            <div class="dw-body f-line">Leading a workshop with <span class="dw-grp">StartGBC at</span> George&nbsp;Brown&nbsp;Polytechnic.</div>
+            <div class="dw-body f-line2">The person you talk to is the person who does the work.</div>
+          </div>
+          <div class="f-photo"><img src="assets/ttw26-workshop.jpg" alt="Trevor Davis leading a workshop at Toronto Tech Week 2026" /></div>
+        </div>
+        <div class="dw-vignette"></div>
+        <div class="dw-grain"></div>
+      </div>
+      <div class="dw-edge"></div>
+    </div>
+
+    <style>
+      [data-composition-id="s09-founder"] .f-grid { flex-direction: row; align-items: center; justify-content: space-between; gap: 80px; padding-top: 150px; }
+      [data-composition-id="s09-founder"] .f-txt { flex: 1 1 auto; max-width: 900px; }
+      [data-composition-id="s09-founder"] .f-name { margin-top: 20px; font-size: 120px; }
+      [data-composition-id="s09-founder"] .f-role { margin-top: 16px; font-family: "Manrope", sans-serif; font-weight: 700; font-size: 36px; color: var(--dw-mint-3); }
+      [data-composition-id="s09-founder"] .f-line { margin-top: 34px; max-width: 760px; }
+      [data-composition-id="s09-founder"] .f-line2 { margin-top: 18px; max-width: 760px; color: var(--dw-text-3); }
+      [data-composition-id="s09-founder"] .f-photo { flex: 0 0 600px; height: 750px; border-radius: 22px; overflow: hidden; border: 1px solid var(--dw-line-2); box-shadow: 0 0 0 1px rgba(127,182,158,0.35), 0 50px 90px -40px rgba(0,0,0,0.8); }
+      [data-composition-id="s09-founder"] .f-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; display: block; }
+    </style>
+
+    <script>
+      (function () {
+        var SLOT = 2.4;
+        var root = document.querySelector('[data-composition-id="s09-founder"]');
+        var q = function (s) { return root.querySelector(s); };
+        var qa = function (s) { return root.querySelectorAll(s); };
+        DW.marks(root);
+        DW.words(root);
+        var tl = gsap.timeline({ paused: true });
+        var t0 = DW.enter(tl, root);
+        DW.rise(tl, q('.f-photo'), t0 + 0.05, { y: 50, ease: 'power3.out', duration: 0.7 });
+        tl.fromTo(q('.f-photo img'), { scale: 1.08 }, { scale: 1.0, duration: 1.6, ease: 'power2.out' }, t0);
+        DW.rise(tl, q('.dw-eyebrow'), t0 + 0.1, { y: 0, x: -30 });
+        DW.rise(tl, q('.f-name'), t0 + 0.2, { y: 50 });
+        DW.rise(tl, q('.f-role'), t0 + 0.45, { y: 20, ease: 'power2.out' });
+        DW.rise(tl, q('.f-line'), t0 + 0.6, { y: 20, ease: 'power2.out' });
+        DW.rise(tl, q('.f-line2'), t0 + 0.75, { y: 20, ease: 'power2.out' });
+        DW.hold(tl, SLOT);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["s09-founder"] = tl;
+      })();
+    </script>
+  </div>
+</template>

@@ -1,51 +1,52 @@
-<template id="s09-cta-template">
+<template id="s10-cta-template">
   <script src="assets/gsap.min.js"></script>
   <script src="assets/deck.js"></script>
 
-  <div data-composition-id="s09-cta" data-start="0" data-duration="2.45" data-width="1920" data-height="1080">
+  <div data-composition-id="s10-cta" data-start="0" data-duration="2.45" data-width="1920" data-height="1080">
     <div class="dw-slide">
       <div class="dw-panel dw-terra">
-        <div class="dw-chrome"><div class="dw-brand">Digiwell<span class="dw-dot">.</span></div><div>WHERE TO START</div><div>09&nbsp;/&nbsp;09</div></div>
+        <div class="dw-chrome"><div class="dw-brand"></div><div>Where to start</div><div>10&nbsp;/&nbsp;10</div></div>
           <div class="dw-rule"></div>
         <div class="dw-content cta-grid">
           <div class="dw-eyebrow">Where to start</div>
           <div class="dw-h-xl cta-h"><span class="cta-a" data-words>Let&rsquo;s talk about</span> <span class="dw-hl"><span class="dw-hl-bar"></span><span class="dw-hl-text">your email.</span></span></div>
           <div class="dw-lede cta-lede">We&rsquo;ll see where things stand and whether there&rsquo;s a useful first project.</div>
-          <div class="cta-actions"><div class="dw-pill">digiwellmarketing.com</div><div class="dw-mono cta-sign">TREVOR DAVIS &middot; TORONTO, ON</div></div>
+          <div class="cta-actions"><div class="dw-pill">digiwellmarketing.com/contact</div><div class="dw-mono cta-sign">Trevor Davis &middot; Toronto, ON</div></div>
         </div>
         <div class="dw-vignette"></div>
         <div class="dw-grain"></div>
       </div>
-      <div class="dw-edge dw-sand"></div>
+      <div class="dw-edge"></div>
     </div>
 
     <style>
-      [data-composition-id="s09-cta"] .cta-grid { justify-content: center; padding-top: 150px; }
-      [data-composition-id="s09-cta"] .cta-h { margin-top: 24px; max-width: 1500px; }
-      [data-composition-id="s09-cta"] .cta-lede { margin-top: 36px; max-width: 1200px; }
-      [data-composition-id="s09-cta"] .cta-actions { margin-top: 60px; display: flex; align-items: center; gap: 44px; }
-      [data-composition-id="s09-cta"] .cta-sign { font-size: 24px; letter-spacing: 3px; color: var(--dw-on-terra-soft); }
+      [data-composition-id="s10-cta"] .cta-grid { justify-content: center; padding-top: 150px; }
+      [data-composition-id="s10-cta"] .cta-h { margin-top: 24px; max-width: 1500px; }
+      [data-composition-id="s10-cta"] .cta-lede { margin-top: 36px; max-width: 1200px; }
+      [data-composition-id="s10-cta"] .cta-actions { margin-top: 60px; display: flex; align-items: center; gap: 44px; }
+      [data-composition-id="s10-cta"] .cta-sign { font-size: 20px; color: var(--dw-text-3); }
     </style>
 
     <script>
       (function () {
         var SLOT = 2.45;
-        var root = document.querySelector('[data-composition-id="s09-cta"]');
+        var root = document.querySelector('[data-composition-id="s10-cta"]');
         var q = function (s) { return root.querySelector(s); };
         var qa = function (s) { return root.querySelectorAll(s); };
+        DW.marks(root);
         DW.words(root);
         var tl = gsap.timeline({ paused: true });
         var t0 = DW.enter(tl, root);
         DW.rise(tl, q('.dw-eyebrow'), t0, { y: 0, x: -30 });
-        DW.rise(tl, qa('.cta-a .dw-w'), t0 + 0.08, { y: 100, stagger: 0.06 });
-        DW.rise(tl, q('.cta-h .dw-hl-text'), t0 + 0.3, { y: 100 });
+        DW.rise(tl, qa('.cta-a .dw-w'), t0 + 0.08, { y: 70, stagger: 0.06 });
+        DW.rise(tl, q('.cta-h .dw-hl-text'), t0 + 0.3, { y: 70 });
         DW.swash(tl, q('.dw-hl-bar'), t0 + 0.62);
         DW.rise(tl, q('.cta-lede'), t0 + 0.55, { y: 24, ease: 'power2.out' });
-        tl.from(q('.dw-pill'), { scale: 0.6, opacity: 0, duration: 0.45, ease: 'back.out(2.2)' }, t0 + 0.8);
+        DW.rise(tl, q('.dw-pill'), t0 + 0.8, { y: 20, ease: 'power3.out' });
         DW.rise(tl, q('.cta-sign'), t0 + 0.95, { y: 0, x: -20, ease: 'power2.out' });
         DW.hold(tl, SLOT);
         window.__timelines = window.__timelines || {};
-        window.__timelines["s09-cta"] = tl;
+        window.__timelines["s10-cta"] = tl;
       })();
     </script>
   </div>
