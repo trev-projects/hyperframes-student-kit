@@ -1,4 +1,4 @@
-# Digiwell Marketing — 17s fast cut
+# Digiwell Marketing — 17s fast cut + 6s bumper
 
 High-energy cut for socials and ads: ~21 cuts on a 120 BPM grid (one beat = 0.5s), whip transitions with
 motion blur, mint streaks and flash frames, workshop footage intercut between the service words, then a
@@ -6,8 +6,16 @@ held end card. Brand: `brand/digiwell/README.md` (Cedar Night).
 
 | File | Format | Use |
 |---|---|---|
-| `exports/digiwell-fast-cut-9x16.mp4` | 1080×1920 | Reels, Shorts, TikTok, Stories (primary) |
-| `exports/digiwell-fast-cut-16x9.mp4` | 1920×1080 | LinkedIn feed, YouTube, pre-roll |
+| `exports/digiwell-fast-cut-9x16.mp4` | 17s, 1080×1920 | Reels, Shorts, TikTok, Stories (primary) |
+| `exports/digiwell-fast-cut-16x9.mp4` | 17s, 1920×1080 | LinkedIn feed, YouTube, pre-roll |
+| `exports/digiwell-fast-cut-1x1.mp4` | 17s, 1080×1080 | LinkedIn and Instagram feed (square fills more of the feed than 16:9) |
+| `exports/digiwell-bumper-9x16.mp4` | 6s, 1080×1920 | Story/Reel tag, bumper ad |
+| `exports/digiwell-bumper-16x9.mp4` | 6s, 1920×1080 | YouTube bumper, end of a talking-head video |
+| `exports/digiwell-bumper-1x1.mp4` | 6s, 1080×1080 | Feed bumper |
+
+**The bumper (6s):** "Your / list / keeps / *growing.*" → "Then *nothing.*" on the mint flash → end card
+(wordmark draws on, "Let's talk about *your email.*", digiwellmarketing.com/contact) held for 4s.
+6s fits YouTube's non-skippable bumper slot.
 
 ## The cut
 
@@ -24,16 +32,17 @@ held end card. Brand: `brand/digiwell/README.md` (Cedar Night).
 
 ## Edit and re-render
 
-Everything lives in `scripts/_write_cut.py`: the `BEATS` list (start, end, kind, copy, size), `STREAKS` and
-`FLASHES`. Keep cuts on 0.25s multiples so they stay on the beat; if you move cuts, move the matching events in
-`scripts/make-sfx.py`.
+Everything lives in `scripts/_write_cut.py`: the `BEATS` list for the fast cut and `BUMPER` for the bumper
+(start, end, kind, copy, size), plus streak and flash times. Layout per shape is CSS in the same file
+(`.v` = 9:16, `.sq` = 1:1). Keep cuts on 0.25s multiples so they stay on the beat; if you move cuts, move the matching events in
+`scripts/make-sfx.py` (fast cut) or `scripts/make-sfx-bumper.py` (bumper).
 
 ```bash
 cd video-projects/digiwell-fast-cut
-python3 scripts/_write_cut.py && python3 scripts/make-sfx.py && node scripts/build-roots.mjs
-npx hyperframes lint && (cd build/vertical && npx hyperframes lint)
-npx hyperframes render --quality standard --output renders/h-final.mp4
-(cd build/vertical && mkdir -p renders && npx hyperframes render --quality standard --output renders/v-final.mp4)
+python3 scripts/_write_cut.py && python3 scripts/make-sfx.py && python3 scripts/make-sfx-bumper.py
+node scripts/build-roots.mjs          # index.html (fast cut 16:9) + build/{cut,bumper}-{16x9,9x16,1x1}/
+for d in . build/*; do (cd $d && npx hyperframes lint && mkdir -p renders && \
+  npx hyperframes render --quality standard --output renders/final.mp4); done
 ```
 
 Then two-pass loudnorm to −14 LUFS (see the sizzle). `build/` is generated; never edit it.
