@@ -94,7 +94,7 @@ f'''      {S.format(c)} .t-grid {{ padding: 90px 120px 90px; justify-content: sp
 
 # 02 — Agenda ----------------------------------------------------------------
 c = "s02-agenda"
-items = [("The problem", "Why the list goes quiet"),
+items = [("The problem", "Why sending isn&rsquo;t enough"),
          ("What we do", "Strategy, copy and implementation"),
          ("How we work", "Fit, scope, test, handover"),
          ("Where to start", "A conversation about your email")]
@@ -124,7 +124,7 @@ files[c] = shell(c, 1.9, f'''{chrome("Section 01", 3)}
           <div class="d-num">01</div>
           <div class="d-text">
             <div class="dw-h-xl d-title" data-words>The problem.</div>
-            <div class="dw-lede d-sub">What happens after people join your list.</div>
+            <div class="dw-lede d-sub">What happens after you hit send.</div>
           </div>
         </div>''',
 f'''      {S.format(c)} .d-grid {{ flex-direction: row; align-items: center; gap: 90px; padding-top: 140px; }}
@@ -141,7 +141,7 @@ files[c] = shell(c, 2.55, f'''{chrome("The problem", 4)}
         <div class="dw-content s-grid">
           <div class="dw-h-l s-l1"><span class="s-pre" data-words>It&rsquo;s not a</span> <span class="dw-w s-strike">traffic<span class="s-bar"></span></span> <span class="dw-w s-post1">problem.</span></div>
           <div class="dw-h-l s-l2"><span class="s-pre2" data-words>It&rsquo;s an</span> <span class="dw-hl"><span class="dw-hl-bar"></span><span class="dw-hl-text">email</span></span> <span class="dw-w s-post">problem.</span></div>
-          <div class="dw-lede s-note">People join your list, then hear nothing useful.</div>
+          <div class="dw-lede s-note">You&rsquo;re sending. It just isn&rsquo;t working as hard as it could.</div>
         </div>''',
 f'''      {S.format(c)} .s-grid {{ justify-content: center; padding-top: 150px; }}
       {S.format(c)} .s-l1 {{ color: var(--dw-text-3); }}
@@ -157,8 +157,8 @@ f'''      {S.format(c)} .s-grid {{ justify-content: center; padding-top: 150px; 
 
 # 05 — Three questions (one per click) ---------------------------------------------
 c = "s05-questions"
-qs = ["What happens after someone subscribes?",
-      "Who owns the newsletter?",
+qs = ["What does a new subscriber get, in order?",
+      "Is the newsletter planned, or written the night before?",
       "What happens after someone enquires?"]
 qhtml = "\n".join(
     f'''            <div class="qn-row qr{i}"><div class="qn-num dw-mono">0{i}</div><div class="qn-q">{t}</div></div>'''
@@ -166,7 +166,7 @@ qhtml = "\n".join(
 files[c] = shell(c, 3.3, f'''{chrome("The problem", 5)}
         <div class="dw-content">
           <div class="dw-eyebrow">Three questions worth asking</div>
-          <div class="dw-h-l qn-head" data-words>Where does your email <span class="dw-acc">go quiet?</span></div>
+          <div class="dw-h-l qn-head" data-words>Where could your email <span class="dw-acc">work harder?</span></div>
           <div class="qn-list">
 {qhtml}
           </div>
@@ -250,9 +250,9 @@ f'''      {S.format(c)} .pr-head {{ margin-top: 18px; }}
 
 # 08 — What you can count on --------------------------------------------------------
 c = "s08-compare"
-before = ["People join and hear nothing useful",
-          "The newsletter goes out when someone remembers",
-          "Enquiries wait on whoever has time"]
+before = ["The newsletter is written the night before",
+          "One welcome email, written years ago",
+          "Every send goes to everyone"]
 after = ["One accountable owner, from strategy to testing",
          "Scope agreed in writing",
          "Built in your existing tools, with your data under your control",

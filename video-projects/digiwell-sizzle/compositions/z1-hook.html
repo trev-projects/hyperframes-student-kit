@@ -9,13 +9,13 @@
         <div class="txt">
           <div class="cn-kick eye">For coaches, consultants, authors and course creators</div>
           <div class="cn-h l1" data-words>You&rsquo;ve already earned <span class="acc">the audience.</span></div>
-          <div class="cn-h l2" data-words>Then the list <span class="acc">goes quiet.</span></div>
+          <div class="cn-h l2" data-words>You&rsquo;re sending. <span class="acc">Is it landing?</span></div>
         </div>
         <div class="ui">
-          <div class="cn-card card c1"><div class="ico">&#9993;</div><div class="meta"><div class="t">New subscriber</div><div class="s">Joined your list</div></div><div class="chip">Just now</div></div>
-          <div class="cn-card card c2"><div class="ico">&#9636;</div><div class="meta"><div class="t">Newsletter</div><div class="s">Still in drafts</div></div><div class="chip">Draft</div></div>
-          <div class="cn-card card c3"><div class="ico">&#8635;</div><div class="meta"><div class="t">Welcome sequence</div><div class="s">Not set up yet</div></div><div class="chip">Off</div></div>
-          <div class="days"><span class="d-lab">Day</span><span class="d-num">1</span><span class="d-state">Nothing sent</span></div>
+          <div class="cn-card card c1"><div class="ico">&#9993;</div><div class="meta"><div class="t">Newsletter</div><div class="s">Written the night before</div></div><div class="chip">Sent</div></div>
+          <div class="cn-card card c2"><div class="ico">&#8635;</div><div class="meta"><div class="t">Welcome email</div><div class="s">One email, from 2022</div></div><div class="chip">Live</div></div>
+          <div class="cn-card card c3"><div class="ico">&#9673;</div><div class="meta"><div class="t">Launch promo</div><div class="s">Sent to everyone</div></div><div class="chip">Sent</div></div>
+          <div class="days"><span class="d-lab">Sent</span><span class="d-num">1</span><span class="d-state">Still guessing</span></div>
         </div>
       </div>
       <div class="cn-grain"></div>
@@ -64,7 +64,7 @@
         var tl = gsap.timeline({ paused: true });
         tl.from(q('.eye'), { y: 16, opacity: 0, duration: 0.5, ease: 'power3.out' }, 0.15);
         tl.from(qa('.l1 .cn-w'), { y: 50, opacity: 0, duration: 0.6, ease: 'power3.out', stagger: 0.06 }, 0.30);
-        // The audience arrives, but nothing around it is running.
+        // They send plenty; none of it is planned to work together.
         ['.c1', '.c2', '.c3'].forEach(function (c, i) {
           tl.from(q(c), { x: 70, opacity: 0, duration: 0.55, ease: 'power3.out' }, 0.90 + i * 0.30);
         });

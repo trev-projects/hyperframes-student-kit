@@ -18,6 +18,7 @@ footage, copy rules and a worked reference project.
 | **Who for** | Coaches, consultants, authors and course creators (established, expert-led businesses) |
 | **Hero line** | Turn the audience you've already earned *into more business.* |
 | **Thesis** | It's not a traffic problem. It's an *email* problem. |
+| **Their reality** | They already send: a newsletter, a welcome email, launch promos. The gap is that it isn't strategic, consistent or doing enough, not that nothing goes out. Frame the pain as "you're sending, is it landing?" |
 | **Offer shape** | One journey at a time (welcome/nurture, newsletter, or enquiry follow-up), built in the tools they already use, one accountable owner for strategy, copy, build and testing |
 | **How we work** | Fit conversation → Scoped build → Test and sign-off → Handover (ongoing help scoped separately) |
 | **Commitments** | One owner. Your tools. Your data. Tested before it goes live. |
@@ -36,6 +37,8 @@ AI is how the work gets done, never the reason to buy.
 - No invented stats, case studies, testimonials or screenshots presented as real.
 - Placeholders never ship on screen. If a number or quote isn't approved, cut the beat.
 - Short plain lines. One idea per beat.
+- Don't write the audience as doing nothing ("the list goes quiet", "nothing sent", "hear nothing"). They send;
+  it just needs to work harder. Show the gap as questions, never as a diagnosis or a made-up result.
 
 ### Approved proof and credits
 | Item | Wording | Status |

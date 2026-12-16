@@ -13,7 +13,7 @@ held end card. Brand: `brand/digiwell/README.md` (Cedar Night).
 | `exports/digiwell-bumper-16x9.mp4` | 6s, 1920×1080 | YouTube bumper, end of a talking-head video |
 | `exports/digiwell-bumper-1x1.mp4` | 6s, 1080×1080 | Feed bumper |
 
-**The bumper (6s):** "Your / list / keeps / *growing.*" → "Then *nothing.*" on the mint flash → end card
+**The bumper (6s):** "You / already / send / *emails.*" → "Sent." → "*Then what?*" on the mint flash → end card
 (wordmark draws on, "Let's talk about *your email.*", digiwellmarketing.com/contact) held for 4s.
 6s fits YouTube's non-skippable bumper slot.
 
@@ -21,9 +21,9 @@ held end card. Brand: `brand/digiwell/README.md` (Cedar Night).
 
 | Time | Beat |
 |---|---|
-| 0–1.25 | "Your / list / keeps / *growing.*" one word per half beat |
-| 1.25–2.75 | Three notification cards slam in, day counter races to 30, "Nothing sent", cards go grey |
-| 2.75–3.75 | "Then" / "*nothing.*" on a mint flash frame with shake |
+| 0–1.25 | "You / already / send / *emails.*" one word per half beat |
+| 1.25–2.75 | Three cards slam in (newsletter written the night before, one welcome email from 2022, launch promo sent to everyone), "Sent" counter races to 30, "Still guessing", cards go grey |
+| 2.75–3.75 | "Sent." / "*Then what?*" on a mint flash frame with shake |
 | 3.75–5.75 | "Not a ~~traffic~~ problem." / "It's an *email* problem." (email zooms in, underline draws) |
 | 5.75–9.0 | Footage / "Strategy." / footage / "*Copy.*" / footage / "Implementation." |
 | 9.0–11.25 | "One owner." / "Your tools." / "Your data." / "Tested before it *goes live.*" |

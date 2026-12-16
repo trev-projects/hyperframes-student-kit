@@ -16,13 +16,13 @@ UNDERLINE = '<svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="t
 # (start, end, kind, payload). Kinds: word, cards, strike, zoom, clip, lower, end.
 # word payload: (html, size class, extra classes). Sizes: xl / l / m.
 BEATS = [
-    (0.00, 0.25, "word", ("Your", "xl", "")),
-    (0.25, 0.50, "word", ("list", "xl", "")),
-    (0.50, 0.75, "word", ("keeps", "xl", "")),
-    (0.75, 1.25, "word", ('<span class="acc">growing.</span>', "xl", "")),
+    (0.00, 0.25, "word", ("You", "xl", "")),
+    (0.25, 0.50, "word", ("already", "xl", "")),
+    (0.50, 0.75, "word", ("send", "xl", "")),
+    (0.75, 1.25, "word", ('<span class="acc">emails.</span>', "xl", "")),
     (1.25, 2.75, "cards", None),
-    (2.75, 3.00, "word", ("Then", "l", "")),
-    (3.00, 3.75, "word", ("nothing.", "xl", "inv")),
+    (2.75, 3.00, "word", ("Sent.", "l", "")),
+    (3.00, 3.75, "word", ("Then what?", "l", "inv")),
     (3.75, 4.75, "strike", None),
     (4.75, 5.75, "zoom", None),
     (5.75, 6.25, "clip", (0.30, "55% 22%")),
@@ -55,13 +55,13 @@ def beat_html(i, start, end, kind, p):
         html, size, extra = p
         return f'<div class="b word {extra}" id="{bid}"><div class="cam"><div class="in"><div class="cn-h w {size}">{html}</div></div></div></div>'
     if kind == "cards":
-        cards = [("&#9993;", "New subscriber", "Joined your list", "Just now"),
-                 ("&#9636;", "Newsletter", "Still in drafts", "Draft"),
-                 ("&#8635;", "Welcome sequence", "Not set up yet", "Off")]
+        cards = [("&#9993;", "Newsletter", "Written the night before", "Sent"),
+                 ("&#8635;", "Welcome email", "One email, from 2022", "Live"),
+                 ("&#9673;", "Launch promo", "Sent to everyone", "Sent")]
         ch = "".join(f'<div class="cn-card card c{k}"><div class="ico">{g}</div><div class="meta"><div class="t">{t}</div><div class="s">{s}</div></div><div class="chip">{c}</div></div>'
                      for k, (g, t, s, c) in enumerate(cards, 1))
         return (f'<div class="b" id="{bid}"><div class="cam"><div class="in cards">{ch}'
-                f'<div class="days"><span class="d-lab">Day</span><span class="d-num">1</span><span class="d-state">Nothing sent</span></div></div></div></div>')
+                f'<div class="days"><span class="d-lab">Sent</span><span class="d-num">1</span><span class="d-state">Still guessing</span></div></div></div></div>')
     if kind == "strike":
         return (f'<div class="b" id="{bid}"><div class="cam"><div class="in"><div class="cn-h w l dim">Not a '
                 f'<span class="cn-w strike">traffic<span class="bar"></span></span> problem.</div></div></div></div>')
@@ -295,15 +295,15 @@ def build(cid, beats, streaks, flashes, total, out):
 COMP = OUT.parent
 build("cut", BEATS, STREAKS, FLASHES, TOTAL, COMP / "cut.html")
 
-# 6s bumper: the opener, the turn, the end card (held 4s). Same beats, same look.
+# 6s bumper: "You already send emails." / "Sent." / "Then what?" / end card (held 4s). Same beats, same look.
 BUMPER_TOTAL = 6.0
 BUMPER = [
-    (0.00, 0.25, "word", ("Your", "xl", "")),
-    (0.25, 0.50, "word", ("list", "xl", "")),
-    (0.50, 0.75, "word", ("keeps", "xl", "")),
-    (0.75, 1.25, "word", ('<span class="acc">growing.</span>', "xl", "")),
-    (1.25, 1.50, "word", ("Then", "l", "")),
-    (1.50, 2.00, "word", ("nothing.", "xl", "inv")),
+    (0.00, 0.25, "word", ("You", "xl", "")),
+    (0.25, 0.50, "word", ("already", "xl", "")),
+    (0.50, 0.75, "word", ("send", "xl", "")),
+    (0.75, 1.25, "word", ('<span class="acc">emails.</span>', "xl", "")),
+    (1.25, 1.50, "word", ("Sent.", "l", "")),
+    (1.50, 2.00, "word", ("Then what?", "l", "inv")),
     (2.00, BUMPER_TOTAL, "end", None),
 ]
 build("bumper", BUMPER, [1.25], [1.50, 2.00], BUMPER_TOTAL, COMP / "bumper.html")

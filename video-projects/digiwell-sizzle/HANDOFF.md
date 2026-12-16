@@ -23,7 +23,7 @@ creators. No stats, no outcome guarantees, no AI-agency language, no em dashes.
 
 | Time | Scene | On screen |
 |---|---|---|
-| 0–5.8 | Hook | For coaches, consultants, authors and course creators. You've already earned *the audience.* (new subscriber / newsletter in drafts / welcome sequence off, "Day 23, nothing sent") Then the list *goes quiet.* |
+| 0–5.8 | Hook | For coaches, consultants, authors and course creators. You've already earned *the audience.* (newsletter written the night before / one welcome email from 2022 / launch promo sent to everyone, "Sent 23, still guessing") You're sending. *Is it landing?* |
 | 5.4–9.6 | Thesis | It's not a ~~traffic~~ problem. It's an *email* problem. |
 | 9.2–15.6 | Services | Email strategy, copy and implementation. Turn the audience you've already earned *into more business.* Strategy / Copy / Implementation. *Start with the one that matters most.* |
 | 15.2–25.6 | How we work | Fit conversation → Scoped build → Test and sign-off → Handover |
